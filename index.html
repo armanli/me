@@ -1,270 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gulherme Santana Pessa | Engenheiro de Software</title>
-  <meta name="description"
-    content="Portfólio de Gulherme Santana Pessa — desenvolvedor backend focado em APIs, modelagem de dados e automação de entrega." />
-  <meta name="keywords" content="backend, Java, Spring Boot, CI/CD, arquitetura de software, dados" />
-  <meta name="theme-color" content="#0f172a" />
-  <link rel="shortcut icon" href="assets/icon.png" />
-  <link rel="stylesheet" href="./style/style.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-</head>
-
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#home">Gulherme Santana Pessa</a>
-      <nav aria-label="Navegação principal">
-        <ul class="nav-list">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#habilidades">Habilidades</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#experiencia">Trajetória</a></li>
-          <li><a href="#evolucao">Evolução</a></li>
-          <li><a href="#contato">Contato</a></li>
+  <head>
+    <meta charset="utf-8" />
+    <title>Guilherme · Desenvolvedor de software</title>
+    <meta
+      name="claude:search"
+      content="Portfólio one-page de um desenvolvedor de software júnior em busca da primeira vaga. Tema escuro grafite com toque de terminal e formas geométricas. Seções: sobre, evolução (estágio na Timeware e estudos de IA), projeto SIPE e contato por LinkedIn e GitHub."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="./assets/icon.png" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <script src="./util/util.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Principal">
+        <a class="logo" href="#topo">&gt;_ armanli</a>
+        <ul>
+          <li><a href="#sobre">sobre</a></li>
+          <li><a href="#evolucao">evolução</a></li>
+          <li><a href="#sipe">sipe</a></li>
+          <li><a href="#contato">contato</a></li>
         </ul>
       </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Engenheiro de Software — Backend</p>
-        <h1 id="hero-title">Desenvolvimento claro e fácil para produção.</h1>
-        <p class="hero-description">
-          Me chamo Gulherme. Trabalho com desenvolvimento de software — APIs bem definidas, consistente e pipelines que
-          reduzem surpresas em produção. Gosto de sistemas onde é possível entender o que acontece em cada camada.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="mailto:guilhermesantanapessa12@gmail.com">Entrar em contato</a>
-          <a class="button secondary" href="#projetos">Ver projetos</a>
-        </div>
-        <div class="hero-highlights" aria-label="Destaques profissionais">
-          <span>APIs REST</span>
-          <span>Arquitetura & Modelagem</span>
-          <span>CI/CD e automação</span>
-          <span>Dados e experimentos</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="about section" id="sobre" aria-labelledby="sobre-title">
-      <div class="section-header">
-        <span class="section-label">Sobre mim</span>
-        <h2 id="sobre-title">Quem eu sou e como eu penso sobre software.</h2>
-      </div>
-      <div class="about-grid">
+    </header>
+    <main id="topo">
+      <section class="hero">
         <div>
-          <p>
-            Trabalho com backend e gosto de construir serviços fáceis de entender e manter. Em vez de atalhos, prefiro
-            escolhas que facilitem mudanças no longo prazo: contratos claros, testes que protejam o time e deploys
-            previsíveis.
+          <p class="prompt">
+            <b>~/portfolio $</b> <span class="cmd">whoami</span>
           </p>
-          <p>
-            Nos últimos meses tenho investido em observabilidade e em automatizar pontos do processo de entrega. Também
-            faço experimentos com dados para extrair informações úteis, sem transformar o projeto em um laboratório
-            infinito.
+          <h1>Guilherme<span class="caret" aria-hidden="true"></span></h1>
+          <p class="lead">
+            Desenvolvedor de software em busca da primeira vaga. Aprendendo IA,
+            DevOps e arquitetura.
           </p>
-        </div>
-        <div class="about-list">
-          <div>
-            <strong>Especialidade</strong>
-            <p>APIs REST, modelagem de dados e arquitetura orientada a serviços.</p>
+          <div class="btns">
+            <a class="btn p" href="#sipe">Ver o SIPE</a
+            ><a class="btn" href="#evolucao">Minha evolução</a>
           </div>
-          <div>
-            <strong>Como trabalho</strong>
-            <p>Iterações curtas, automação e documentação mínima necessária para que outros também entendam o sistema.
+        </div>
+        <svg
+          class="geo"
+          viewBox="0 0 300 300"
+          role="img"
+          aria-label="Composição de formas geométricas"
+        >
+          <rect
+            x="20"
+            y="20"
+            width="140"
+            height="140"
+            fill="none"
+            stroke="#7aa2ff"
+            stroke-width="3"
+          />
+          <circle cx="190" cy="120" r="80" fill="#3ddc97" />
+          <polygon points="70,280 190,170 280,280" fill="#ffb86b" />
+          <line
+            x1="20"
+            y1="200"
+            x2="110"
+            y2="200"
+            stroke="#98a0a6"
+            stroke-width="2"
+          />
+          <line
+            x1="20"
+            y1="212"
+            x2="80"
+            y2="212"
+            stroke="#98a0a6"
+            stroke-width="2"
+          />
+        </svg>
+      </section>
+
+      <section id="sobre">
+        <h2>Sobre</h2>
+        <div class="about">
+          <p>
+            Java/Spring Boot e Dev C#/.NET, em busca da primeira vaga. Estagiei
+            na Timeware com .NET e React. Estudo IA, DevOps e arquitetura para
+            crescer em desenvolvimento e infraestrutura.
+          </p>
+          <ul class="areas">
+            <li>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                aria-hidden="true"
+              >
+                <circle cx="10" cy="10" r="9" fill="#3ddc97" />
+              </svg>
+              <span>IA<small>LLMs, agentes e IA aplicada a dev</small></span>
+            </li>
+            <li>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                aria-hidden="true"
+              >
+                <rect x="1" y="1" width="18" height="18" fill="#7aa2ff" />
+              </svg>
+              <span
+                >DevOps<small
+                  >Azure, GitHub Actions, Terraform, Prometheus, Grafana</small
+                ></span
+              >
+            </li>
+            <li>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                aria-hidden="true"
+              >
+                <polygon points="10,1 19,19 1,19" fill="#ffb86b" />
+              </svg>
+              <span
+                >Desenvolvimento<small
+                  >C#/.NET, Java/Spring Boot, arquitetura</small
+                ></span
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="evolucao">
+        <h2>Evolução</h2>
+        <ol class="tl">
+          <li class="now">
+            <p class="when">agora</p>
+            <h3>Estudando IA</h3>
+            <p>
+              LLMs, agentes e prompt engineering, além de IA aplicada ao
+              desenvolvimento, com copilots e automação.
             </p>
-          </div>
-          <div>
-            <strong>Foco atual</strong>
-            <p>Observabilidade, pipelines e uso prático de dados para decisões de produto.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="skills section" id="habilidades" aria-labelledby="skills-title">
-      <div class="section-header">
-        <span class="section-label">Habilidades</span>
-        <h2 id="skills-title">Técnicas que realmente importam.</h2>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card">
-          <h3>Backend</h3>
-          <p>Java e Spring Boot, microsserviços e design de APIs REST que favorecem manutenção.</p>
-        </article>
-        <article class="skill-card">
-          <h3>Banco de dados</h3>
-          <p>MySQL, PostgreSQL, Redis e otimização para consultas específicas.</p>
-        </article>
-        <article class="skill-card">
-          <h3>APIs</h3>
-          <p>Contratos claros, versionamento, testes e autenticação simples.</p>
-        </article>
-        <article class="skill-card">
-          <h3>DevOps & CI/CD</h3>
-          <p>Docker, GitHub Actions e pipelines.</p>
-        </article>
-        <article class="skill-card">
-          <h3>Dados & IA (em estudo)</h3>
-          <p>Provas de conceito para usar dados em decisões de produto e automações pontuais.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="projects section" id="projetos" aria-labelledby="projects-title">
-      <div class="section-header">
-        <span class="section-label">Projetos</span>
-        <h2 id="projects-title">Projetos que estruturei</h2>
-      </div>
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-meta">
-            <div class="project-links">
-              <a href="https://mopo.app.br" target="_blank" rel="noopener" class="button primary">Site</a>
-              <a href="https://github.com/armanli/sistema-de-organizacao-de-eventos" target="_blank" rel="noopener"
-                class="button secondary">Repositório</a>
-            </div>
-          </div>
-          <h3>Mercado Online de Produtos Orgânicos</h3>
-          <p>Plataforma para vendas e gestão de produtos. No backend, implementei fluxo de pedidos, controle de estoque
-            e integrações de entrega. O foco foi manter a consistência dos dados e reduzir pontos de falha.</p>
-          <img src="./assets/preview-mopo.png" alt="Preview do projeto MOPO" />
-          <div class="project-stack">
-            <ul class="project-stack-list">
-              <li>Java</li>
-              <li>Spring Boot</li>
-              <li>PostgreSQL</li>
-              <li>Docker</li>
+          </li>
+          <li>
+            <p class="when">06/2026 a 08/2026</p>
+            <h3>Estagiário de desenvolvimento de software · Timeware</h3>
+            <p>Programação, correção de bugs e evolução de sistemas.</p>
+            <ul class="tags">
+              <li>.NET</li>
+              <li>React</li>
+              <li>JavaScript</li>
             </ul>
-          </div>
-        </article>
+          </li>
+        </ol>
+      </section>
 
-        <article class="project-card">
-          <div class="project-meta">
-            <div class="project-links">
-              <a href="https://github.com/armanli/sistema-de-organizacao-de-eventos" target="_blank" rel="noopener"
-                class="button primary">Site</a>
-              <a href="https://github.com/armanli/sistema-de-organizacao-de-eventos" target="_blank" rel="noopener"
-                class="button secondary">Repositório</a>
+      <section id="sipe">
+        <h2>Projeto</h2>
+        <div class="proj">
+          <h3>SIPE · Sistema Integrado de Planejamento Educacional</h3>
+          <p>
+            App para planejamento educacional, com IA integrada para auxílio no
+            desenvolvimento de planos de aula. O MVP foi escopado em três níveis
+            e evolui aos poucos.
+          </p>
+          <div class="lv">
+            <div class="c">
+              <strong>Core MVP</strong>base da API e telas iniciais
             </div>
+            <div><strong>Complementar</strong>evolução do MVP</div>
+            <div><strong>Backlog futuro</strong>ideias mapeadas</div>
           </div>
-          <h3>Sistema de organização de eventos</h3>
-          <p>Projeto para gerenciar eventos com foco em backend: filas de processamento, persistência e integrações. O
-            aprendizado principal foi criar contratos claros entre serviços e garantir tolerância a falhas.</p>
-          <img src="./assets/preview-restaurant.png" alt="Preview do projeto de organização de eventos" />
-          <div class="project-stack">
-            <ul class="project-stack-list">
-              <li>Java</li>
-              <li>APIs REST</li>
-              <li>MySQL</li>
-              <li>CI/CD</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="experience section" id="experiencia" aria-labelledby="experience-title">
-      <div class="section-header">
-        <span class="section-label">Trajetória</span>
-        <h2 id="experience-title">Evolução prática — do ensino ao produto.</h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-date">02/2024 – 11/2024</span>
-          <div>
-            <h3>Monitor de Programação — IFSP</h3>
-            <p>Auxiliei alunos em lógica, Java e web. Ensinar reforçou minha clareza ao documentar e explicar decisões
-              técnicas.</p>
+          <div class="btns">
+            <a
+              class="btn p"
+              href="https://github.com/SIPE-for-Education"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Ver repositório no GitHub</a
+            >
           </div>
         </div>
-        <div class="timeline-item">
-          <span class="timeline-date">2024 — Hoje</span>
-          <div>
-            <h3>Projetos pessoais e contribuições</h3>
-            <p>Desenvolvo APIs e automações com foco em reduzir dívida técnica e automatizar deploys e testes.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="growth section" id="evolucao" aria-labelledby="growth-title">
-      <div class="section-header">
-        <span class="section-label">Evolução</span>
-        <h2 id="growth-title">O que estou estudando e por quê.</h2>
-      </div>
-      <div class="growth-grid">
-        <div class="growth-card">
-          <h3>Arquitetura de software</h3>
-          <p>Decisões que mantêm o sistema compreensível e permitem mudanças seguras.</p>
+      <section id="contato">
+        <h2>Contato</h2>
+        <p style="margin: 0 0 20px; max-width: 52ch">
+          Aberto a oportunidades em desenvolvimento, IA, DevOps e outros.
+        </p>
+        <div class="btns">
+          <a
+            class="btn p"
+            href="https://wa.me/5511915144268"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp</a
+          >
+          <a
+            class="btn"
+            href="https://www.linkedin.com/in/guiarmanli/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            class="btn"
+            href="https://github.com/armanli"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
         </div>
-        <div class="growth-card">
-          <h3>Observabilidade</h3>
-          <p>Logs, métricas e tracing para diagnóstico rápido sem adivinhação.</p>
-        </div>
-        <div class="growth-card">
-          <h3>CI/CD e automação</h3>
-          <p>Pipeline que valida e entrega com mínimo de intervenção manual.</p>
-        </div>
-        <div class="growth-card">
-          <h3>IA aplicada</h3>
-          <p>Experimentos práticos para usar dados em decisões de produto, com entregas pequenas e mensuráveis.</p>
-        </div>
-        <div class="growth-card">
-          <h3>Engenharia de dados</h3>
-          <p>Pipelines simples e testes para garantir qualidade da informação consumida pelo produto.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact section" id="contato" aria-labelledby="contact-title">
-      <div class="section-header">
-        <span class="section-label">Contato</span>
-        <h2 id="contact-title">Vamos conversar sobre desenvolvimento.</h2>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-card" style="display: flex; flex-direction: column;">
-          <div>
-            <h3>Fale direto comigo</h3>
-            <p>Se tem uma vaga, uma proposta ou uma questão técnica, envie uma mensagem.</p>
-          </div>
-
-          <div>
-            <a class="button primary" href="mailto:guilhermesantanapessa12@gmail.com">Enviar e-mail</a>
-            <a class="button primary" href="https://wa.me/5511915144268">Enviar WhatsApp</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-
-    <div class="contact-card contact-links">
-      <div>
-        <a href="https://github.com/armanli" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
-      </div>
-      <div>
-        <a href="https://www.linkedin.com/in/guiarmanli/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i>
-          LinkedIn</a>
-      </div>
-      <div>
-        <a href="mailto:guilhermesantanapessa12@gmail.com"><i class="bi bi-envelope"></i> Email</a>
-      </div>
-      <div>
-        <p>&copy; 2026 Gulherme Santana Pessa</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="dist/js/site.js" defer></script>
-</body>
-
+      </section>
+    </main>
+    <footer>© 2026 Guilherme</footer>
+  </body>
 </html>
